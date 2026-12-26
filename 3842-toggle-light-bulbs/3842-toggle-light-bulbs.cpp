@@ -9,7 +9,7 @@ public:
 
         vector<int> result;
 
-        for(int i = 0; i < 101; i++){
+        for(int i = 1; i <= 100; i++){
             if(arr[i]){
                 result.push_back(i);
             }
